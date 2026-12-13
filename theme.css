@@ -6,17 +6,27 @@
 }
 
 /* hero */
-.hero { background: linear-gradient(180deg, #EAF3FF 0%, #DCEBFC 55%, #F3F7FB 100%); overflow: hidden; position: relative; }
-.hero::before { content: ''; position: absolute; inset-inline-start: -8%; bottom: -12%; width: 130%; height: 46%; background: radial-gradient(60% 100% at 50% 100%, rgba(11, 42, 74, .08), transparent 70%); pointer-events: none; }
-.hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; align-items: center; gap: 26px; min-height: min(80vh, 700px); padding-block: 40px; position: relative; }
-.hero h1 { font-size: clamp(2.7rem, 6.6vw, 4.6rem); line-height: 1.16; }
-.hero p { margin-top: 20px; font-size: 1.18rem; color: var(--muted); max-width: 46ch; }
-.hero .cta { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
-.hero-scene { width: min(100%, 520px); aspect-ratio: 1 / 1; justify-self: center; }
-@media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; } .hero-scene { width: min(78%, 340px); order: -1; } }
+.hero {
+  background:
+    linear-gradient(180deg, rgba(7,18,33,.30) 0%, rgba(7,18,33,.58) 55%, rgba(7,18,33,.94) 100%),
+    url('img/hero-jet.jpg') center 42%/cover no-repeat;
+  overflow: hidden; position: relative; color: var(--on-brand); padding-bottom: 130px;
+}
+.hero-grid { display: grid; justify-items: center; text-align: center; gap: 10px; min-height: min(62vh, 560px); padding-block: 72px 20px; position: relative; }
+.hero-copy { max-width: 56ch; }
+.hero h1 { font-size: clamp(2.7rem, 6.6vw, 4.6rem); line-height: 1.16; text-shadow: 0 6px 30px rgba(0,0,0,.35); }
+.hero p { margin-top: 20px; font-size: 1.18rem; color: #D7E4F2; max-width: 46ch; margin-inline: auto; }
+.hero .cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 30px; }
 
 /* search widget */
-.search { background: #fff; border: 1px solid var(--line); border-radius: 24px; padding: 22px; box-shadow: 0 30px 60px -40px rgba(11, 30, 51, .35); margin-top: 38px; }
+.search-sec { position: relative; z-index: 5; margin-top: -108px; }
+.search-sec h2, .search-sec > .wrap > p { color: var(--on-brand); text-shadow: 0 4px 20px rgba(0,0,0,.4); }
+.search-sec p { color: #D7E4F2; }
+.search {
+  background: rgba(255,255,255,.86); backdrop-filter: blur(20px) saturate(140%); -webkit-backdrop-filter: blur(20px) saturate(140%);
+  border: 1px solid rgba(255,255,255,.6); border-radius: 24px; padding: 22px;
+  box-shadow: 0 50px 90px -35px rgba(5,14,28,.6); margin-top: 24px;
+}
 .search-grid { display: grid; grid-template-columns: 1fr 1fr 1fr auto; gap: 14px; align-items: end; }
 .search .f { margin: 0; }
 .search .f small { color: var(--muted); font-weight: 400; }
@@ -30,13 +40,19 @@
 .dest-grid { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 36px; }
 @media (max-width: 1000px) { .dest-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 620px) { .dest-grid { grid-template-columns: 1fr; } }
-.dest { background: var(--brand); color: var(--on-brand); border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 10px; transition: transform .5s var(--ease), box-shadow .5s; }
+.dest {
+  position: relative; overflow: hidden; background: var(--brand) center/cover no-repeat;
+  color: var(--on-brand); border-radius: 22px; padding: 22px; min-height: 230px;
+  display: flex; flex-direction: column; justify-content: flex-end; gap: 6px;
+  transition: transform .5s var(--ease), box-shadow .5s;
+}
+.dest::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,30,51,0) 28%, rgba(8,18,33,.92) 100%); }
+.dest > * { position: relative; z-index: 1; }
 .dest:hover { transform: translateY(-6px); box-shadow: 0 28px 48px -26px rgba(11, 30, 51, .55); }
-.dest svg { width: 72px; height: 54px; }
 .dest .route { font-weight: 700; font-size: 1.12rem; }
-.dest .from { color: #AEC6E0; font-size: .92rem; }
-.dest .price { margin-top: auto; font: 700 1.1rem 'Jost', var(--body); color: var(--accent); }
-.dest .price small { color: #AEC6E0; font: 400 .82rem var(--body); }
+.dest .from { color: #D7E4F2; font-size: .92rem; }
+.dest .price { margin-top: 6px; font: 700 1.1rem 'Jost', var(--body); color: var(--accent); }
+.dest .price small { color: #D7E4F2; font: 400 .82rem var(--body); }
 
 /* features */
 .feat-grid { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 36px; }

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<link rel="icon" href="data:,">
+<link rel="icon" href="img/skyra-mark-figma.png">
 <meta name="color-scheme" content="light">
 <title>Skyra | بوابة حجز طيران (نموذج تصوري من SEYOFI)</title>
 <meta name="description" content="نموذج تصوري لبوابة حجز طيران: مقارنة أسعار بين شركات الطيران، بحث رحلات تفاعلي، ومشهد طائرة ثلاثي الأبعاد. صممه SEYOFI لعرض الأسلوب لوكالات السفر في أسواق جديدة، وليس موقع حجز حقيقي.">
@@ -38,13 +38,6 @@
           <a class="btn" href="#search">ابحث عن رحلة</a>
           <a class="btn ghost" href="#dest">شاهد الوجهات</a>
         </div>
-      </div>
-      <div class="scene hero-scene" aria-hidden="true">
-        <canvas data-scene="jet" data-colors="#EAF3FF,#0B2A4A,#1C6FEB,#F2A33D"></canvas>
-        <svg class="scene-fallback" viewBox="0 0 200 200" role="img" aria-label="طائرة تحلّق فوق خط أفق">
-          <path d="M20 140 Q100 60 180 140" fill="none" stroke="#9FC2E8" stroke-width="3" stroke-dasharray="4 8"/>
-          <path d="M70 90 100 60 130 90 112 92 108 120 92 120 88 92Z" fill="#0B2A4A"/>
-        </svg>
       </div>
     </div>
   </section>
@@ -86,33 +79,27 @@
       <h2 data-reveal>وجهات يبحث عنها مسافرو المنطقة</h2>
       <p data-reveal>أسعار تقديرية لذهاب وعودة، تتغيّر بالموسم والتوفر — في موقعك الحقيقي تُسحب من أنظمة الحجز مباشرة.</p>
       <ul class="dest-grid">
-        <li class="dest" data-reveal>
-          <svg viewBox="0 0 80 60" aria-hidden="true"><rect x="8" y="30" width="10" height="24" fill="#1C6FEB"/><rect x="22" y="14" width="12" height="40" fill="#F2A33D"/><rect x="38" y="24" width="9" height="30" fill="#AEC6E0"/><rect x="51" y="8" width="13" height="46" fill="#1C6FEB"/><rect x="0" y="54" width="80" height="2" fill="#AEC6E0"/></svg>
+        <li class="dest" style="background-image:url('img/dest-dubai.jpg')" data-reveal>
           <span class="route">جدة → دبي</span><span class="from">ذهاب وعودة</span>
           <span class="price">من 420 ر.س <small>تقديري</small></span>
         </li>
-        <li class="dest" data-reveal>
-          <svg viewBox="0 0 80 60" aria-hidden="true"><rect x="10" y="26" width="11" height="28" fill="#AEC6E0"/><rect x="25" y="10" width="13" height="44" fill="#F2A33D"/><circle cx="31.5" cy="8" r="4" fill="#F2A33D"/><rect x="42" y="20" width="10" height="34" fill="#1C6FEB"/><rect x="56" y="30" width="10" height="24" fill="#AEC6E0"/><rect x="0" y="54" width="80" height="2" fill="#AEC6E0"/></svg>
+        <li class="dest" style="background-image:url('img/dest-doha.jpg')" data-reveal>
           <span class="route">الرياض → الدوحة</span><span class="from">ذهاب وعودة</span>
           <span class="price">من 380 ر.س <small>تقديري</small></span>
         </li>
-        <li class="dest" data-reveal>
-          <svg viewBox="0 0 80 60" aria-hidden="true"><path d="M8 54 24 20 40 54Z" fill="#F2A33D"/><path d="M30 54 44 26 58 54Z" fill="#1C6FEB"/><path d="M50 54 60 34 70 54Z" fill="#AEC6E0"/><rect x="0" y="54" width="80" height="2" fill="#AEC6E0"/></svg>
+        <li class="dest" style="background-image:url('img/dest-cairo.jpg')" data-reveal>
           <span class="route">جدة → القاهرة</span><span class="from">ذهاب وعودة</span>
           <span class="price">من 510 ر.س <small>تقديري</small></span>
         </li>
-        <li class="dest" data-reveal>
-          <svg viewBox="0 0 80 60" aria-hidden="true"><path d="M4 54 Q40 8 76 54Z" fill="none" stroke="#1C6FEB" stroke-width="3"/><rect x="36" y="16" width="8" height="38" fill="#F2A33D"/><rect x="0" y="54" width="80" height="2" fill="#AEC6E0"/></svg>
+        <li class="dest" style="background-image:url('img/dest-istanbul.jpg')" data-reveal>
           <span class="route">الدمام → إسطنبول</span><span class="from">ذهاب وعودة</span>
           <span class="price">من 690 ر.س <small>تقديري</small></span>
         </li>
-        <li class="dest" data-reveal>
-          <svg viewBox="0 0 80 60" aria-hidden="true"><rect x="12" y="24" width="56" height="8" fill="#AEC6E0"/><rect x="18" y="32" width="10" height="22" fill="#1C6FEB"/><rect x="35" y="14" width="10" height="40" fill="#F2A33D"/><rect x="52" y="32" width="10" height="22" fill="#1C6FEB"/><rect x="0" y="54" width="80" height="2" fill="#AEC6E0"/></svg>
+        <li class="dest" style="background-image:url('img/dest-abudhabi.jpg')" data-reveal>
           <span class="route">الرياض → أبوظبي</span><span class="from">ذهاب وعودة</span>
           <span class="price">من 350 ر.س <small>تقديري</small></span>
         </li>
-        <li class="dest" data-reveal>
-          <svg viewBox="0 0 80 60" aria-hidden="true"><path d="M10 54 Q24 24 38 54Z" fill="#1C6FEB"/><path d="M34 54 Q48 20 62 54Z" fill="#F2A33D"/><rect x="0" y="54" width="80" height="2" fill="#AEC6E0"/></svg>
+        <li class="dest" style="background-image:url('img/dest-muscat.jpg')" data-reveal>
           <span class="route">جدة → مسقط</span><span class="from">ذهاب وعودة</span>
           <span class="price">من 299 ر.س <small>تقديري</small></span>
         </li>
@@ -199,7 +186,7 @@
           <p>نرسل أول شاشة باسم وكالتك خلال يومين، والتسليم الكامل يعتمد على ربطه بأنظمة الحجز التي تتعامل معها — نحدده معك بعد أول شاشة.</p>
         </details>
       </div>
-      <p class="ai-note">Skyra نموذج تصوري صممه SEYOFI لعرض الأسلوب لوكالات السفر. الرحلات والأسعار افتراضية، والمشهد ثلاثي الأبعاد مرسوم بالكامل بالكود دون صور، ولا يُجمع أي بيان ولا يُنفَّذ أي دفع.</p>
+      <p class="ai-note">Skyra نموذج تصوري صممه SEYOFI لعرض الأسلوب لوكالات السفر. الرحلات والأسعار افتراضية، وصور الوجهات والواجهة مولّدة بالذكاء الاصطناعي (Gemini / Nano Banana)، ولا يُجمع أي بيان ولا يُنفَّذ أي دفع.</p>
     </div>
   </section>
 </main>
