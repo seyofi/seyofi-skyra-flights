@@ -1,0 +1,77 @@
+/* Skyra: night-sky navy, horizon sky-blue, warm boarding-pass amber for the one accent. */
+:root {
+  --bg: #F3F7FB; --ink: #0B1E33; --muted: #4E6478; --brand: #0B2A4A; --on-brand: #F3F7FB;
+  --accent: #F2A33D; --on-accent: #241404; --soft: #E6EEF7; --line: rgba(11, 30, 51, .14);
+  --head: 'Reem Kufi', 'Bodoni Moda', Georgia, serif;
+}
+
+/* hero */
+.hero { background: linear-gradient(180deg, #EAF3FF 0%, #DCEBFC 55%, #F3F7FB 100%); overflow: hidden; position: relative; }
+.hero::before { content: ''; position: absolute; inset-inline-start: -8%; bottom: -12%; width: 130%; height: 46%; background: radial-gradient(60% 100% at 50% 100%, rgba(11, 42, 74, .08), transparent 70%); pointer-events: none; }
+.hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; align-items: center; gap: 26px; min-height: min(80vh, 700px); padding-block: 40px; position: relative; }
+.hero h1 { font-size: clamp(2.7rem, 6.6vw, 4.6rem); line-height: 1.16; }
+.hero p { margin-top: 20px; font-size: 1.18rem; color: var(--muted); max-width: 46ch; }
+.hero .cta { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+.hero-scene { width: min(100%, 520px); aspect-ratio: 1 / 1; justify-self: center; }
+@media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; } .hero-scene { width: min(78%, 340px); order: -1; } }
+
+/* search widget */
+.search { background: #fff; border: 1px solid var(--line); border-radius: 24px; padding: 22px; box-shadow: 0 30px 60px -40px rgba(11, 30, 51, .35); margin-top: 38px; }
+.search-grid { display: grid; grid-template-columns: 1fr 1fr 1fr auto; gap: 14px; align-items: end; }
+.search .f { margin: 0; }
+.search .f small { color: var(--muted); font-weight: 400; }
+.stepper { display: flex; align-items: center; gap: 10px; min-height: 52px; border: 1.5px solid var(--line); border-radius: 14px; padding: 0 10px; justify-content: space-between; }
+.stepper button { width: 32px; height: 32px; border-radius: 50%; border: 1.5px solid var(--line); background: var(--soft); font-size: 1.1rem; cursor: pointer; line-height: 1; }
+.stepper button:hover { background: var(--accent); border-color: var(--accent); }
+.search button.btn { height: 52px; min-height: 0; }
+@media (max-width: 920px) { .search-grid { grid-template-columns: 1fr 1fr; } .search button.btn { grid-column: 1 / -1; justify-content: center; } }
+
+/* destinations */
+.dest-grid { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 36px; }
+@media (max-width: 1000px) { .dest-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 620px) { .dest-grid { grid-template-columns: 1fr; } }
+.dest { background: var(--brand); color: var(--on-brand); border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 10px; transition: transform .5s var(--ease), box-shadow .5s; }
+.dest:hover { transform: translateY(-6px); box-shadow: 0 28px 48px -26px rgba(11, 30, 51, .55); }
+.dest svg { width: 72px; height: 54px; }
+.dest .route { font-weight: 700; font-size: 1.12rem; }
+.dest .from { color: #AEC6E0; font-size: .92rem; }
+.dest .price { margin-top: auto; font: 700 1.1rem 'Jost', var(--body); color: var(--accent); }
+.dest .price small { color: #AEC6E0; font: 400 .82rem var(--body); }
+
+/* features */
+.feat-grid { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 36px; }
+@media (max-width: 1000px) { .feat-grid { grid-template-columns: repeat(2, 1fr); } }
+.feat { display: flex; flex-direction: column; gap: 10px; padding-top: 18px; border-top: 2px solid var(--brand); }
+.feat svg { width: 34px; height: 34px; }
+.feat h3 { font-size: 1.1rem; }
+.feat p { color: var(--muted); font-size: .96rem; }
+
+/* how it works */
+.steps-list { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 38px; }
+@media (max-width: 860px) { .steps-list { grid-template-columns: 1fr; } }
+.steps-list li { display: grid; gap: 10px; border-top: 1.5px solid var(--line); padding-top: 18px; }
+.steps-list .n { font: 600 2.4rem/1 'Jost', var(--body); color: var(--accent); }
+.steps-list p { color: var(--muted); }
+
+/* deal banner */
+.deal { background: linear-gradient(120deg, var(--brand), #123457); color: var(--on-brand); border-radius: 28px; padding: clamp(28px, 5vw, 48px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
+.deal .tag { display: inline-block; background: var(--accent); color: var(--on-accent); font-weight: 700; font-size: .85rem; padding: 5px 14px; border-radius: 999px; margin-bottom: 10px; }
+.deal h2 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); }
+.deal p { color: #C7D8EA; margin-top: 8px; }
+.deal .btn { background: var(--on-brand); color: var(--brand); border-color: var(--on-brand); }
+
+/* build-for-you CTA */
+.build { background: var(--soft); border-radius: 28px; padding: clamp(28px, 5vw, 48px); text-align: center; }
+.build .price-tag { font: 700 1.6rem 'Jost', var(--body); color: var(--brand); margin: 14px 0 22px; }
+.build .cta { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
+
+/* faq */
+.faq-list { margin-top: 30px; display: grid; gap: 2px; border-top: 1.5px solid var(--line); }
+.faq-list details { border-bottom: 1.5px solid var(--line); padding-block: 16px; }
+.faq-list summary { cursor: pointer; font-weight: 700; font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: '+'; font-size: 1.4rem; color: var(--accent); flex: none; }
+.faq-list details[open] summary::after { content: '–'; }
+.faq-list p { margin-top: 10px; color: var(--muted); }
+
+.ai-note { color: var(--muted); font-size: .9rem; margin-top: 16px; }

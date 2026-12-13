@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<meta name="color-scheme" content="light">
+<title>Skyra | بوابة حجز طيران (نموذج تصوري من SEYOFI)</title>
+<meta name="description" content="نموذج تصوري لبوابة حجز طيران: مقارنة أسعار بين شركات الطيران، بحث رحلات تفاعلي، ومشهد طائرة ثلاثي الأبعاد. صممه SEYOFI لعرض الأسلوب لوكالات السفر في أسواق جديدة، وليس موقع حجز حقيقي.">
+<link rel="stylesheet" href="kit/fonts/fonts.css">
+<link rel="stylesheet" href="kit/base.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<a class="skip" href="#search">انتقل إلى البحث عن رحلة</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#hero" aria-label="Skyra، الرئيسية">Skyra <small>سكايرا</small></a>
+    <nav class="nav" id="nav" aria-label="التنقل الرئيسي">
+      <a href="#dest">الوجهات</a>
+      <a href="#how">كيف نعمل</a>
+      <a href="#faq">الأسئلة</a>
+      <a class="btn small" href="#search">جرّب البحث</a>
+    </nav>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="القائمة"><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1 data-reveal>رحلتك القادمة،<br>بسعر تطمئن له</h1>
+        <p data-reveal>بوابة تقارن شركات الطيران والعروض معًا، وتُظهر السعر النهائي من أول نظرة، بلا رسوم مخفية ولا مفاجآت عند الدفع.</p>
+        <div class="cta" data-reveal>
+          <a class="btn" href="#search">ابحث عن رحلة</a>
+          <a class="btn ghost" href="#dest">شاهد الوجهات</a>
+        </div>
+      </div>
+      <div class="scene hero-scene" aria-hidden="true">
+        <canvas data-scene="jet" data-colors="#EAF3FF,#0B2A4A,#1C6FEB,#F2A33D"></canvas>
+        <svg class="scene-fallback" viewBox="0 0 200 200" role="img" aria-label="طائرة تحلّق فوق خط أفق">
+          <path d="M20 140 Q100 60 180 140" fill="none" stroke="#9FC2E8" stroke-width="3" stroke-dasharray="4 8"/>
+          <path d="M70 90 100 60 130 90 112 92 108 120 92 120 88 92Z" fill="#0B2A4A"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="section search-sec" id="search">
+    <div class="wrap">
+      <h2 data-reveal>ابحث، قارن، ثم احجز</h2>
+      <p data-reveal>هذا نموذج تصوري: البحث هنا لا يتصل بأي نظام حجز حقيقي.</p>
+      <form class="search" id="flight-search" data-reveal autocomplete="off">
+        <div class="search-grid">
+          <label class="f">من
+            <select id="from" name="from">
+              <option>جدة (JED)</option><option>الرياض (RUH)</option><option>الدمام (DMM)</option>
+            </select>
+          </label>
+          <label class="f">إلى
+            <select id="to" name="to">
+              <option>دبي (DXB)</option><option>الدوحة (DOH)</option><option>القاهرة (CAI)</option><option>إسطنبول (IST)</option><option>أبوظبي (AUH)</option><option>مسقط (MCT)</option>
+            </select>
+          </label>
+          <label class="f">تاريخ السفر
+            <input type="date" id="date" name="date">
+          </label>
+          <label class="f">المسافرون
+            <div class="stepper">
+              <button type="button" id="pax-minus" aria-label="إنقاص عدد المسافرين">−</button>
+              <span id="pax-count">1</span>
+              <button type="button" id="pax-plus" aria-label="زيادة عدد المسافرين">+</button>
+            </div>
+          </label>
+        </div>
+        <button class="btn" type="submit" style="margin-top:16px">ابحث عن رحلات</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section" id="dest">
+    <div class="wrap">
+      <h2 data-reveal>وجهات يبحث عنها مسافرو المنطقة</h2>
+      <p data-reveal>أسعار تقديرية لذهاب وعودة، تتغيّر بالموسم والتوفر — في موقعك الحقيقي تُسحب من أنظمة الحجز مباشرة.</p>
+      <ul class="dest-grid">
+        <li class="dest" data-reveal>
+          <svg viewBox="0 0 80 60" aria-hidden="true"><rect x="8" y="30" width="10" height="24" fill="#1C6FEB"/><rect x="22" y="14" width="12" height="40" fill="#F2A33D"/><rect x="38" y="24" width="9" height="30" fill="#AEC6E0"/><rect x="51" y="8" width="13" height="46" fill="#1C6FEB"/><rect x="0" y="54" width="80" height="2" fill="#AEC6E0"/></svg>
+          <span class="route">جدة → دبي</span><span class="from">ذهاب وعودة</span>
+          <span class="price">من 420 ر.س <small>تقديري</small></span>
+        </li>
+        <li class="dest" data-reveal>
+          <svg viewBox="0 0 80 60" aria-hidden="true"><rect x="10" y="26" width="11" height="28" fill="#AEC6E0"/><rect x="25" y="10" width="13" height="44" fill="#F2A33D"/><circle cx="31.5" cy="8" r="4" fill="#F2A33D"/><rect x="42" y="20" width="10" height="34" fill="#1C6FEB"/><rect x="56" y="30" width="10" height="24" fill="#AEC6E0"/><rect x="0" y="54" width="80" height="2" fill="#AEC6E0"/></svg>
+          <span class="route">الرياض → الدوحة</span><span class="from">ذهاب وعودة</span>
+          <span class="price">من 380 ر.س <small>تقديري</small></span>
+        </li>
+        <li class="dest" data-reveal>
+          <svg viewBox="0 0 80 60" aria-hidden="true"><path d="M8 54 24 20 40 54Z" fill="#F2A33D"/><path d="M30 54 44 26 58 54Z" fill="#1C6FEB"/><path d="M50 54 60 34 70 54Z" fill="#AEC6E0"/><rect x="0" y="54" width="80" height="2" fill="#AEC6E0"/></svg>
+          <span class="route">جدة → القاهرة</span><span class="from">ذهاب وعودة</span>
+          <span class="price">من 510 ر.س <small>تقديري</small></span>
+        </li>
+        <li class="dest" data-reveal>
+          <svg viewBox="0 0 80 60" aria-hidden="true"><path d="M4 54 Q40 8 76 54Z" fill="none" stroke="#1C6FEB" stroke-width="3"/><rect x="36" y="16" width="8" height="38" fill="#F2A33D"/><rect x="0" y="54" width="80" height="2" fill="#AEC6E0"/></svg>
+          <span class="route">الدمام → إسطنبول</span><span class="from">ذهاب وعودة</span>
+          <span class="price">من 690 ر.س <small>تقديري</small></span>
+        </li>
+        <li class="dest" data-reveal>
+          <svg viewBox="0 0 80 60" aria-hidden="true"><rect x="12" y="24" width="56" height="8" fill="#AEC6E0"/><rect x="18" y="32" width="10" height="22" fill="#1C6FEB"/><rect x="35" y="14" width="10" height="40" fill="#F2A33D"/><rect x="52" y="32" width="10" height="22" fill="#1C6FEB"/><rect x="0" y="54" width="80" height="2" fill="#AEC6E0"/></svg>
+          <span class="route">الرياض → أبوظبي</span><span class="from">ذهاب وعودة</span>
+          <span class="price">من 350 ر.س <small>تقديري</small></span>
+        </li>
+        <li class="dest" data-reveal>
+          <svg viewBox="0 0 80 60" aria-hidden="true"><path d="M10 54 Q24 24 38 54Z" fill="#1C6FEB"/><path d="M34 54 Q48 20 62 54Z" fill="#F2A33D"/><rect x="0" y="54" width="80" height="2" fill="#AEC6E0"/></svg>
+          <span class="route">جدة → مسقط</span><span class="from">ذهاب وعودة</span>
+          <span class="price">من 299 ر.س <small>تقديري</small></span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section feat-sec">
+    <div class="wrap">
+      <h2 data-reveal>لماذا تحجز عبر Skyra</h2>
+      <ul class="feat-grid">
+        <li class="feat" data-reveal>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#0B2A4A" stroke-width="1.8"><path d="M4 12h16M14 6l6 6-6 6M10 18l-6-6 6-6"/></svg>
+          <h3>مقارنة فورية</h3><p>كل شركات الطيران على نفس المسار في شاشة واحدة، بلا تنقّل بين مواقع.</p>
+        </li>
+        <li class="feat" data-reveal>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#0B2A4A" stroke-width="1.8"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg>
+          <h3>دفع آمن بخطوة</h3><p>إدخال البيانات مرة واحدة، وتذكرتك تصلك فور تأكيد الدفع.</p>
+        </li>
+        <li class="feat" data-reveal>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#0B2A4A" stroke-width="1.8"><path d="M12 3v2M12 19v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M3 12h2M19 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/><circle cx="12" cy="12" r="4"/></svg>
+          <h3>تنبيه عند انخفاض السعر</h3><p>احفظ المسار، ونرسل لك رسالة إذا نزل سعره قبل سفرك.</p>
+        </li>
+        <li class="feat" data-reveal>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#0B2A4A" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <h3>دعم على واتساب</h3><p>سؤال عن حجز أو تغيير موعد؟ نرد خلال دقائق على مدار اليوم.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="wrap">
+      <h2 data-reveal>كيف تحجز رحلتك</h2>
+      <ol class="steps-list">
+        <li data-reveal><span class="n">1</span><h3>اختر الوجهة والتاريخ</h3><p>من وإلى، وتاريخ الذهاب — والعودة إن أردت رحلة مزدوجة.</p></li>
+        <li data-reveal><span class="n">2</span><h3>قارن الأسعار والمواعيد</h3><p>كل الخيارات مرتبة بالسعر والمدة، مع تفاصيل التوقف إن وُجد.</p></li>
+        <li data-reveal><span class="n">3</span><h3>ادفع واستلم تذكرتك</h3><p>تأكيد فوري على بريدك وواتساب، بدون انتظار.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="deal" data-reveal>
+        <div>
+          <span class="tag">عرض محدود</span>
+          <h2>جدة – دبي ذهاب وعودة من 780 ر.س</h2>
+          <p>على مقاعد محددة هذا الشهر — سعر تقديري لعرض فكرة الصفحة.</p>
+        </div>
+        <a class="btn" href="#search">ابحث عن هذا العرض</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="build" data-reveal>
+        <h2>تريد بوابة حجز مثل هذه لوكالتك السياحية؟</h2>
+        <p class="price-tag">بداية من 1,990 ريال — بلا أي مقدم</p>
+        <p>نجهّز لك أول شاشة باسم وكالتك خلال يومين دون التزام، وتدفع بعد اعتماد النتيجة وقبل التسليم.</p>
+        <div class="cta">
+          <a class="btn" href="https://wa.me/966508500819?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A8%D9%88%D8%A7%D8%A8%D8%A9%20%D8%AD%D8%AC%D8%B2%20%D8%B7%D9%8A%D8%B1%D8%A7%D9%86%20%D9%85%D8%AB%D9%84%20Skyra" rel="noopener">راسلنا على واتساب</a>
+          <a class="btn ghost" href="https://seyofi.github.io/seyofi-intelligent-core/" rel="noopener">موقع SEYOFI</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <h2 data-reveal>أسئلة شائعة</h2>
+      <div class="faq-list" data-reveal>
+        <details>
+          <summary>هل يمكنني فعلًا حجز تذكرة من هذه الصفحة؟</summary>
+          <p>لا. هذه الصفحة نموذج تصوري لعرض الأسلوب والتجربة، ولا تتصل بأي شركة طيران أو نظام حجز حقيقي.</p>
+        </details>
+        <details>
+          <summary>من أين تأتي أسعار الرحلات المعروضة؟</summary>
+          <p>أسعار تقديرية وُضعت لتوضيح شكل الصفحة فقط. في الموقع الحقيقي تُسحب الأسعار من أنظمة شركات الطيران مباشرة.</p>
+        </details>
+        <details>
+          <summary>كم يستغرق بناء موقع حجز حقيقي بهذا الشكل؟</summary>
+          <p>نرسل أول شاشة باسم وكالتك خلال يومين، والتسليم الكامل يعتمد على ربطه بأنظمة الحجز التي تتعامل معها — نحدده معك بعد أول شاشة.</p>
+        </details>
+      </div>
+      <p class="ai-note">Skyra نموذج تصوري صممه SEYOFI لعرض الأسلوب لوكالات السفر. الرحلات والأسعار افتراضية، والمشهد ثلاثي الأبعاد مرسوم بالكامل بالكود دون صور، ولا يُجمع أي بيان ولا يُنفَّذ أي دفع.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <div class="logo">Skyra <small>سكايرا</small></div>
+      <p class="concept">نموذج تصوري صممه <span class="brand-sey">SEYOFI</span> لعرض الأسلوب لوكالات السفر في أسواق جديدة. الرحلات والأسعار افتراضية، ولا يُجمع أي بيان حقيقي.</p>
+    </div>
+    <div><p><a href="https://seyofi.github.io/seyofi-intelligent-core/" rel="noopener">موقع SEYOFI</a></p></div>
+  </div>
+</footer>
+
+<script src="kit/kit.js"></script>
+<script src="kit/scene.js"></script>
+<script>
+(function () {
+  var pax = 1, count = document.getElementById('pax-count');
+  document.getElementById('pax-plus').addEventListener('click', function () { if (pax < 9) { pax++; count.textContent = pax; } });
+  document.getElementById('pax-minus').addEventListener('click', function () { if (pax > 1) { pax--; count.textContent = pax; } });
+  var d = document.getElementById('date');
+  if (d) d.min = new Date().toISOString().slice(0, 10);
+  document.getElementById('flight-search').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var from = document.getElementById('from').value, to = document.getElementById('to').value, date = d.value || 'أي تاريخ';
+    Kit.show('نتائج البحث (نموذج تصوري)', from + ' ← ' + to + '\nالتاريخ: ' + date + '\nعدد المسافرين: ' + pax, 'في موقعك الحقيقي تظهر هنا رحلات فعلية من أنظمة شركات الطيران، لا رسالة توضيحية.');
+  });
+})();
+</script>
+</body>
+</html>
